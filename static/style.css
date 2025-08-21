@@ -1,0 +1,417 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+  background: linear-gradient(to right, #791adf, #2b77fc);
+  color: #fff;
+}
+
+/* Navbar */
+nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1rem 2rem;
+  background: rgba(0, 0, 0, 0.356);
+  
+  font-size: x-large;
+}
+
+nav .logo {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+nav .menu a {
+  margin-left: 1rem;
+  text-decoration: none;
+  color: #fff;
+  transition: 0.3s;
+}
+
+nav .menu a:hover {
+  color: #ffd700;
+}
+
+/* Hero */
+.hero {
+  text-align: center;
+  margin-top: 10%;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.7rem 1.5rem;
+  background: #ffd700;
+  color: #000;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ff9800;
+  transform: scale(1.05);
+}
+
+/* Forms */
+.form-container {
+   background: linear-gradient(to right, #cf1adf, hsl(249, 97%, 58%));
+  padding: 3rem;
+  max-width: 400px;
+  margin: 3rem auto;
+  border-radius: 10px;
+  text-align: center;
+  border: 3px yellow solid;
+  border-radius: 50px 10px 10px ;
+}
+
+.form-container input, .form-container textarea {
+  width: 93%;
+  margin: 0.5rem 0;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+}
+
+.form-container button {
+  width: 100%;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 5px;
+  background: #ffd700;
+  color: #000;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.form-container button:hover {
+  background: #ff9800;
+  transform: translateY(-2px);
+}
+p{
+    color: #fff;
+    font-size: large;
+    font-weight: 600;
+}
+a{
+    color: #ff9800;
+    font-size: large;
+    font-weight: 600;
+}
+/* Container */
+.add-note-container {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+.add-note-container h2 {
+  text-align: center;
+  font-size: 1.8rem;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Form */
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Input & Textarea */
+.note-form input,
+.note-form textarea {
+  padding: 12px 15px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border 0.3s;
+}
+
+.note-form input:focus,
+.note-form textarea:focus {
+  border: 1px solid #4A90E2;
+}
+
+/* Button */
+.note-form button {
+  padding: 12px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  background: #4A90E2;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.note-form button:hover {
+  background: #357ABD;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .add-note-container {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  .add-note-container h2 {
+    font-size: 1.5rem;
+  }
+
+  .note-form input,
+  .note-form textarea {
+    font-size: 0.95rem;
+  }
+
+  .note-form button {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .add-note-container {
+    padding: 12px;
+  }
+
+  .note-form input,
+  .note-form textarea {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+
+  .note-form button {
+    font-size: 0.9rem;
+    padding: 10px;
+  }
+}
+  /* Container */
+  .notes-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+  }
+
+  .notes-container h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #333;
+  }
+
+  /* Search */
+  .search-form {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .search-form input {
+    padding: 10px;
+    width: 40%;
+    border: 1px solid #ccc;
+    border-radius: 8px 0 0 8px;
+    font-size: 1rem;
+  }
+
+
+  .search-form button {
+    padding: 10px 20px;
+    border: none;
+    background: #4CAF50;
+    color: white;
+    font-size: 1rem;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .search-form button:hover {
+    background: #45a049;
+  }
+
+  /* Add Note Button */
+  .add-btn-container {
+    text-align: center;
+    margin: 20px 0;
+  }
+
+  .add-btn {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    font-size: 2rem;
+    line-height: 50px;
+    border-radius: 50%;
+    background: #4CAF50;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: 0.3s;
+  }
+
+  .add-btn:hover {
+    background: #45a049;
+    transform: scale(1.1);
+  }
+
+  /* Notes Grid */
+  .notes-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 20px;
+  }
+
+  .note-card {
+    background: white;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .note-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15);
+  }
+
+  .note-card h3 {
+    margin: 0 0 10px;
+    font-size: 1.3rem;
+    color: #222;
+  }
+
+  .note-card p {
+    font-size: 1rem;
+    color: #555;
+    margin-bottom: 15px;
+  }
+
+  .note-actions {
+    display: flex;
+    justify-content: space-between;
+  }
+
+  .edit-btn, .delete-btn {
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: 0.3s;
+  }
+
+  .edit-btn {
+    background: #2196F3;
+    color: white;
+  }
+
+  .edit-btn:hover {
+    background: #1976D2;
+  }
+
+  .delete-btn {
+    background: #f44336;
+    color: white;
+  }
+
+  .delete-btn:hover {
+    background: #d32f2f;
+  }
+
+  /* Responsive */
+  @media (max-width: 600px) {
+    .search-form input {
+      width: 100%;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+
+    .search-form {
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .search-form button {
+      border-radius: 8px;
+      width: 100%;
+    }
+  }
+
+ 
+.edit-note-container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+}
+
+.edit-note-container h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.note-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.note-form label {
+  font-weight: bold;
+  margin-bottom: 5px;
+  color: #444;
+}
+
+.note-form input,
+.note-form textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+  width: 95%;
+}
+
+.note-form textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.note-form button {
+  background: #007BFF;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s ease;
+}
+
+.note-form button:hover {
+  background: #0056b3;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .edit-note-container {
+    margin: 15px;
+    padding: 15px;
+  }
+}

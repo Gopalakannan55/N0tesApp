@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="notes-container">
+  <h2>My Notes</h2>
+
+  <!-- Search -->
+  <form method="GET" action="{{ url_for('notes') }}" class="search-form">
+    <input type="text" name="q" placeholder="Search notes..." value="{{ request.args.get('q', '') }}">
+    <button type="submit">Search</button>
+  </form>
+
+  <!-- Add Note Button -->
+  <div class="add-btn-container">
+    <a href="{{ url_for('add_note') }}" class="add-btn">+</a>
+  </div>
+
+  <!-- Notes Grid -->
+  <div class="notes-list">
+    {% for note in notes %}
+      <div class="note-card">
+        <h3>{{ note['title'] }}</h3>
+        <p>{{ note['content'] }}</p>
+        <div class="note-actions">
+          <a href="{{ url_for('edit', id=note['id']) }}" class="edit-btn">Edit</a>
+          <a href="{{ url_for('delete', id=note['id']) }}" class="delete-btn">Delete</a>
+        </div>
+      </div>
+    {% else %}
+      <p>No notes found.</p>
+    {% endfor %}
+  </div>
+</div>
+{% endblock %}

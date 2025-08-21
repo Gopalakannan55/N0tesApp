@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="edit-note-container">
+  <h2>Edit Note</h2>
+  
+  <!-- Form to edit the note -->
+  <form method="POST" class="note-form">
+    <label for="title">Title</label>
+    <input type="text" id="title" name="title" value="{{ note['title'] }}" required>
+
+    <label for="content">Content</label>
+    <textarea id="content" name="content" required>{{ note['content'] }}</textarea>
+
+    <button type="submit">Update Note</button>
+  </form>
+</div>
+
+
+{% endblock %}
